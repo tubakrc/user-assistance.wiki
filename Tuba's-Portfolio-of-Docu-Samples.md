@@ -7,3 +7,5 @@ _**This is the first page of this documentation.**_
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
+![This is a christmas tree.](https://github.com/tubakrc/user-assistance/blob/main/tree.jpg)
+
